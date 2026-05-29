@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>景点详情 - 老君山</title>
+    <meta name="description" content="老君山景点详细介绍，包含游览路线、最佳观赏时间和实用信息">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">⛰️</span>
+                <span class="logo-text">老君山</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="切换导航">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="scenic.html" class="active">景点介绍</a></li>
+                <li><a href="history.html">历史文化</a></li>
+                <li><a href="food.html">美食文化</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <header class="page-header">
+        <div class="page-header-content">
+            <h1 id="detailTitle">金顶道观群</h1>
+            <p id="detailSubtitle">天下第一仙山的标志性景观</p>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-inner">
+            <a href="../index.html">首页</a>
+            <span class="breadcrumb-separator">/</span>
+            <a href="scenic.html">景点介绍</a>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-current" id="breadcrumbCurrent">金顶道观群</span>
+        </div>
+    </nav>
+
+    <!-- 详情内容 -->
+    <section class="detail-section">
+        <div class="detail-container">
+            <a href="scenic.html" class="back-link">← 返回景点列表</a>
+            
+            <div class="detail-image-main" id="detailImage">
+                <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #c9a227 0%, #8b6914 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                    金顶道观群景观
+                </div>
+            </div>
+
+            <div class="detail-content" id="detailContent">
+                <h2>景点概述</h2>
+                <p>金顶道观群位于老君山主峰之巅，海拔2217米，是老君山最具代表性的建筑群。这里坐落着金殿、亮宝台、玉皇顶三座金色道观，全部采用铜鎏金工艺建造，在阳光下熠熠生辉，宛如天上宫阙。</p>
+                <p>金顶道观群始建于唐代，历经宋、元、明、清各代修缮扩建，现存建筑多为明清风格。三座道观呈品字形分布，金殿居中，亮宝台和玉皇顶分立两侧，共同构成了壮观的建筑群。</p>
+
+                <h2>主要建筑</h2>
+                <p><strong>金殿</strong>：金顶道观群的核心建筑，供奉太上老君。殿高12米，全部采用铜鎏金工艺，重檐歇山顶，飞檐翘角，气势恢宏。殿内老君像高5米，为明代铜铸，工艺精湛。</p>
+                <p><strong>亮宝台</strong>：位于金殿左侧，相传为老子展示法宝之地。台上建有亮宝阁，内藏历代道教文物，是研究道教文化的重要场所。</p>
+                <p><strong>玉皇顶</strong>：位于金殿右侧，供奉玉皇大帝。登顶可俯瞰整个道观群，是观赏日出和云海的最佳位置。</p>
+
+                <h2>游览路线</h2>
+                <div class="route-timeline">
+                    <div class="route-item">
+                        <h4>起点：索道下站</h4>
+                        <p>乘坐一级索道至中天门，约15分钟</p>
+                    </div>
+                    <div class="route-item">
+                        <h4>中天门</h4>
+                        <p>可选择乘坐二级索道或徒步登山</p>
+                    </div>
+                    <div class="route-item">
+                        <h4>十里画屏入口</h4>
+                        <p>沿栈道步行，欣赏悬崖绝壁风光</p>
+                    </div>
+                    <div class="route-item">
+                        <h4>马鬃岭</h4>
+                        <p>登顶主峰，360度俯瞰群山</p>
+                    </div>
+                    <div class="route-item">
+                        <h4>金顶道观群</h4>
+                        <p>参观金殿、亮宝台、玉皇顶</p>
+                    </div>
+                    <div class="route-item">
+                        <h4>玻璃观景台</h4>
+                        <p>体验悬空玻璃平台，拍摄云海</p>
+                    </div>
+                </div>
+
+                <h2>最佳观赏时间</h2>
+                <div class="detail-info-box">
+                    <h3>四季皆宜，各有特色</h3>
+                    <ul>
+                        <li><strong>春季（3-5月）</strong>：山花烂漫，杜鹃花开，气温适宜</li>
+                        <li><strong>夏季（6-8月）</strong>：云海频发，避暑胜地，平均气温22℃</li>
+                        <li><strong>秋季（9-11月）</strong>：天高气爽，红叶满山，能见度最佳</li>
+                        <li><strong>冬季（12-2月）</strong>：银装素裹，雪景金顶，别有一番韵味</li>
+                    </ul>
+                </div>
+
+                <h2>实用信息</h2>
+                <div class="detail-info-box">
+                    <h3>游览贴士</h3>
+                    <ul>
+                        <li>建议穿着舒适的运动鞋，山顶气温较低需备外套</li>
+                        <li>日出时间约为5:30-6:30（夏季）/ 6:30-7:30（冬季）</li>
+                        <li>山顶有餐饮供应，但价格较高，建议自备干粮</li>
+                        <li>雨天路滑，建议携带雨具和防滑装备</li>
+                        <li>高海拔地区注意防晒，紫外线较强</li>
+                    </ul>
+                </div>
+
+                <h2>交通指南</h2>
+                <p><strong>自驾路线</strong>：从洛阳市区出发，沿洛栾高速行驶约2小时至栾川出口，再行驶20分钟即达景区。</p>
+                <p><strong>公共交通</strong>：洛阳汽车站有直达老君山的旅游专线，每天8:00、10:00发车，车程约2.5小时。</p>
+                <p><strong>景区内交通</strong>：景区提供观光车服务，往返于游客中心和索道站之间，票价20元。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>老君山</h3>
+                    <p>天下无双圣境，世界第一仙山</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="微信">📱</a>
+                        <a href="#" aria-label="微博">📝</a>
+                        <a href="#" aria-label="抖音">🎵</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>快速导航</h4>
+                    <ul>
+                        <li><a href="scenic.html">景点介绍</a></li>
+                        <li><a href="history.html">历史文化</a></li>
+                        <li><a href="food.html">美食文化</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>地址：河南省洛阳市栾川县老君山景区</p>
+                    <p>电话：0379-66838888</p>
+                    <p>邮箱：info@laojunshan.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>老君山文旅官方网站 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // 根据URL参数加载不同的景点详情
+        const urlParams = new URLSearchParams(window.location.search);
+        const scenicId = urlParams.get('id') || 'jinding';
+        
+        const scenicData = {
+            jinding: {
+                title: '金顶道观群',
+                subtitle: '天下第一仙山的标志性景观',
+                image: 'linear-gradient(135deg, #c9a227 0%, #8b6914 100%)',
+                imageText: '金顶道观群景观'
+            },
+            huaping: {
+                title: '十里画屏',
+                subtitle: '中原第一画廊，十里山水画卷',
+                image: 'linear-gradient(135deg, #2d8a3e 0%, #1a5f2a 100%)',
+                imageText: '十里画屏景观'
+            },
+            zhuimeng: {
+                title: '追梦谷',
+                subtitle: '原始生态峡谷，天然氧吧',
+                image: 'linear-gradient(135deg, #4a90a4 0%, #2c5f6f 100%)',
+                imageText: '追梦谷景观'
+            },
+            laozi: {
+                title: '老子文化苑',
+                subtitle: '世界最高老子铜像，道家文化圣地',
+                image: 'linear-gradient(135deg, #8b7355 0%, #5a4a3a 100%)',
+                imageText: '老子文化苑景观'
+            },
+            boli: {
+                title: '玻璃观景台',
+                subtitle: '悬空玻璃平台，云端惊险体验',
+                image: 'linear-gradient(135deg, #6b8e9f 0%, #4a6b7a 100%)',
+                imageText: '玻璃观景台景观'
+            },
+            mazong: {
+                title: '马鬃岭',
+                subtitle: '老君山主峰，观日出云海最佳处',
+                image: 'linear-gradient(135deg, #7a9b76 0%, #4a6b47 100%)',
+                imageText: '马鬃岭景观'
+            }
+        };
+
+        const data = scenicData[scenicId];
+        if (data) {
+            document.getElementById('detailTitle').textContent = data.title;
+            document.getElementById('detailSubtitle').textContent = data.subtitle;
+            document.getElementById('breadcrumbCurrent').textContent = data.title;
+            
+            const imageDiv = document.getElementById('detailImage').querySelector('div');
+            imageDiv.style.background = data.image;
+            imageDiv.textContent = data.imageText;
+        }
+    </script>
+</body>
+</html>
